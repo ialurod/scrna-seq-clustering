@@ -24,16 +24,13 @@ Clustering and biomarker analysis of myeloid progenitor single-cell RNA-seq data
 
 ```text
 .
-├── docs/               # Project statement and reference materials
 ├── data/
-│   ├── raw/            # Raw / downloaded datasets (git-ignored)
-│   └── processed/      # Normalized and reduced AnnData objects (git-ignored)
-├── notebooks/          # Exploratory and step-by-step analysis notebooks
-├── src/                # Reusable Python modules (preprocessing, clustering, metrics)
-├── results/
-│   ├── figures/        # Generated UMAP, t-SNE, and marker plots
-│   └── tables/         # Validation scores and marker gene tables
-├── report/             # Final project report and write-up
+│   └── raw/            # Cached dataset downloaded by Scanpy (git-ignored)
+├── docs/
+│   └── Small Project 2.pdf
+├── figures/            # Exported plots and figures
+├── notebooks/
+│   └── analysis.ipynb  # Main analysis notebook
 ├── requirements.txt    # Python dependencies
 └── README.md
 ```

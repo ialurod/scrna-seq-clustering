@@ -37,8 +37,7 @@ env/
 # Data & Large Bioinformatics Artifacts
 data/raw/*
 !data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
+notebooks/data/
 *.h5
 *.h5ad
 *.loom
