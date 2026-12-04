@@ -1,0 +1,14 @@
+scanpy
+anndata
+scikit-learn
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+umap-learn
+igraph
+leidenalg
+louvain
+jupyter
+ipykernel
